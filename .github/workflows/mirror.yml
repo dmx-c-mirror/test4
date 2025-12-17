@@ -1,0 +1,11 @@
+name: Mirror to Remote Repository
+
+on:
+  push:
+    branches:
+      - '**'
+
+jobs:
+  mirror:
+    uses: dmx-a/reusable-workflows/.github/workflows/mirror-reusable.yml@main
+    secrets: inherit
